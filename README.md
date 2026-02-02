@@ -35,7 +35,7 @@ A comprehensive AI-powered IELTS preparation platform built with Next.js 14, Sup
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/khandakerirfanrafi/Languagelearning.git
    cd ielts-saas
    ```
 
